@@ -1,0 +1,22 @@
+# Core scientific stack
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+
+# Machine learning
+scikit-learn>=1.3
+
+# Time series
+sktime>=0.25
+prophet>=1.1
+
+# Robust outlier filter
+hampel>=1.0.2
+
+# Plotting (for notebooks / examples)
+matplotlib>=3.7
+seaborn>=0.12
+
+# Notebook support (optional but recommended)
+jupyter>=1.0
+ipykernel>=6.25
